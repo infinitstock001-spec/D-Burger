@@ -1,0 +1,445 @@
+DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>D' Burgers | Hamburguesas Smash en Fray Luis Beltrán y Villa Nueva</title>
+  <meta name="description" content="D' Burgers: hamburguesas estilo smash en Fray Luis Beltrán y Villa Nueva, Mendoza. 15 variedades, promos, combos y delivery por WhatsApp.">
+  <meta property="og:title" content="D' Burgers | Hamburguesas Smash">
+  <meta property="og:description" content="15 variedades de hamburguesas smash en Fray Luis Beltrán y Villa Nueva, Mendoza. Pedí por WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:image" content="">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#inicio">Saltar al contenido</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container nav-wrap"><!
+      <a href="#inicio" class="logo" aria-label="D' Burgers inicio">
+        <span class="logo-mark">D'</span> BURGERS
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <a href="#inicio" class="nav-link active">Inicio</a>
+        <a href="#carta" class="nav-link">Carta</a>
+        <a href="#promos" class="nav-link">Promos</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+        <a class="btn btn-primary nav-cta" href="https://wa.me/5492615136193?text=Hola%20D'%20Burgers!%20Quiero%20hacer%20un%20pedido." target="_blank" rel="noopener noreferrer">Pedí por WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="inicio">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-glow hero-glow-a"></div>
+        <div class="hero-glow hero-glow-b"></div>
+        <div class="hero-grid"></div>
+      </div>
+      <div class="container hero-content">
+        <p class="eyebrow reveal">SMASH BURGERS · MENDOZA</p>
+        <h1 class="hero-title reveal">
+          <span>D'</span> BURGERS
+        </h1>
+        <p class="hero-subtitle reveal">Hamburguesas estilo smash</p>
+        <p class="hero-location reveal">📍 Fray Luis Beltrán · Villa Nueva</p>
+        <div class="hero-actions reveal">
+          <a href="#carta" class="btn btn-primary">Ver carta</a>
+          <a href="https://wa.me/5492615136193?text=Hola%20D'%20Burgers!%20Quiero%20hacer%20un%20pedido." class="btn btn-outline" target="_blank" rel="noopener noreferrer">Pedir por WhatsApp</a>
+        </div>
+        <div class="hero-stats reveal">
+          <div class="stat"><span class="stat-num">15</span><span class="stat-label">Variedades</span></div>
+          <div class="stat"><span class="stat-num">SMASH</span><span class="stat-label">Estilo real</span></div>
+          <div class="stat"><span class="stat-num">🔥</span><span class="stat-label">A toda brasa</span></div>
+        </div>
+      </div>
+      <!-- REEMPLAZAR IMAGEN: foto hero de hamburguesa smash en alta calidad -->
+    </section>
+
+    <section class="section" id="carta">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Burger Menú</p>
+          <h2 class="section-title">15 variedades <span>para elegir</span></h2>
+          <p class="section-desc">Todas se arman estilo smash. Elegí tu tamaño: Simple, Doble o Triple.</p>
+        </div>
+
+        <div class="menu-toolbar reveal">
+          <label class="search-wrap" for="burger-search">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input type="search" id="burger-search" placeholder="Buscar hamburguesa o ingrediente..." autocomplete="off">
+          </label>
+          <div class="filter-chips" aria-label="Filtros rápidos">
+            <button class="chip active" data-filter="all" type="button">Todas</button>
+            <button class="chip" data-filter="bacon" type="button">Bacon</button>
+            <button class="chip" data-filter="cheddar" type="button">Cheddar</button>
+            <button class="chip" data-filter="picante" type="button">Picante</button>
+          </div>
+        </div>
+
+        <div class="burger-grid" id="burger-grid" aria-live="polite"></div>
+        <p class="empty-state" id="burger-empty" hidden>No encontramos burgers con esa búsqueda. Probá con otro ingrediente.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="precios">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Tamaños</p>
+          <h2 class="section-title">Precios por <span>tamaño</span></h2>
+        </div>
+        <div class="price-table-wrap reveal">
+          <table class="price-table">
+            <thead>
+              <tr>
+                <th>Tamaño</th>
+                <th>Precio</th>
+                <th>Ideal para</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="size-badge">Simple</span></td>
+                <td class="price-cell">$15.000</td>
+                <td>Hambre real</td>
+              </tr>
+              <tr class="featured-row">
+                <td><span class="size-badge hot">Doble</span></td>
+                <td class="price-cell">$18.000</td>
+                <td>La más elegida</td>
+              </tr>
+              <tr>
+                <td><span class="size-badge">Triple</span></td>
+                <td class="price-cell">$21.000</td>
+                <td>Nivel bestia</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="infantil-pollo">
+      <div class="container two-col">
+        <article class="info-card reveal">
+          <div class="info-card-top">
+            <p class="eyebrow">Para los peques</p>
+            <h2 class="section-title small">Menú <span>infantil</span></h2>
+          </div>
+          <div class="placeholder-media" aria-hidden="true">
+            <span>🍔</span>
+            <!-- REEMPLAZAR IMAGEN: foto menú infantil -->
+          </div>
+          <p class="info-desc">Cheddar, mayonesa y ketchup.</p>
+          <div class="info-price-row">
+            <span class="size-badge">Simple</span>
+            <span class="info-price">$13.500</span>
+          </div>
+          <button class="btn btn-primary add-direct" data-name="Menú Infantil" data-size="Simple" data-price="13500">Pedir</button>
+        </article>
+
+        <article class="info-card reveal">
+          <div class="info-card-top">
+            <p class="eyebrow">Alternativa</p>
+            <h2 class="section-title small">Medallón de <span>pollo</span></h2>
+          </div>
+          <div class="placeholder-media" aria-hidden="true">
+            <span>🍗</span>
+            <!-- REEMPLAZAR IMAGEN: foto medallón de pollo -->
+          </div>
+          <p class="info-desc">Medallón de pollo crocante, ideal para variar tu combo smash.</p>
+          <div class="info-price-row">
+            <span class="size-badge hot">Consultar</span>
+            <span class="info-price">Por WhatsApp</span>
+          </div>
+          <a class="btn btn-primary" href="https://wa.me/5492615136193?text=Hola%20D'%20Burgers!%20Quiero%20consultar%20por%20el%20medall%C3%B3n%20de%20pollo." target="_blank" rel="noopener noreferrer">Pedir</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="promos">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Imperdibles</p>
+          <h2 class="section-title">Super <span>promos</span></h2>
+          <p class="section-desc">Combos pensados para compartir, ahorrar y comer como se debe.</p>
+        </div>
+        <div class="promo-grid">
+          <article class="promo-card reveal">
+            <div class="promo-tag">PROMO</div>
+            <div class="placeholder-media small" aria-hidden="true"><span>🍔🍔</span><!-- REEMPLAZAR IMAGEN: foto promo --></div>
+            <h3>Promo Dúo Smash</h3>
+            <p>2 burgers simples a elección + papas para compartir.</p>
+            <div class="promo-bottom">
+              <span class="info-price">Consultar</span>
+              <a class="btn btn-primary btn-sm" href="https://wa.me/5492615136193?text=Hola%20D'%20Burgers!%20Quiero%20pedir%20la%20Promo%20D%C3%BAo%20Smash." target="_blank" rel="noopener noreferrer">Pedir</a>
+            </div>
+          </article>
+          <article class="promo-card reveal">
+            <div class="promo-tag">PROMO</div>
+            <div class="placeholder-media small" aria-hidden="true"><span>🍔🍟🥤</span><!-- REEMPLAZAR IMAGEN: foto promo combo --></div>
+            <h3>Combo Smash</h3>
+            <p>Burger a elección + papas + bebida.</p>
+            <div class="promo-bottom">
+              <span class="info-price">Consultar</span>
+              <a class="btn btn-primary btn-sm" href="https://wa.me/5492615136193?text=Hola%20D'%20Burgers!%20Quiero%20pedir%20el%20Combo%20Smash." target="_blank" rel="noopener noreferrer">Pedir</a>
+            </div>
+          </article>
+          <article class="promo-card reveal">
+            <div class="promo-tag">PROMO</div>
+            <div class="placeholder-media small" aria-hidden="true"><span>🔥🍔</span><!-- REEMPLAZAR IMAGEN: foto promo triple --></div>
+            <h3>Promo Bestia</h3>
+            <p>Burger triple a elección + papas grandes.</p>
+            <div class="promo-bottom">
+              <span class="info-price">Consultar</span>
+              <a class="btn btn-primary btn-sm" href="https://wa.me/5492615136193?text=Hola%20D'%20Burgers!%20Quiero%20pedir%20la%20Promo%20Bestia." target="_blank" rel="noopener noreferrer">Pedir</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="lomo">
+      <div class="container">
+        <div class="feature-banner reveal">
+          <div>
+            <p class="eyebrow">Fuera de serie</p>
+            <h2 class="section-title">Super Lomo <span>+ Papas</span></h2>
+            <p class="section-desc">El clásico bien cargado, con papas para completar el plan.</p>
+            <a class="btn btn-primary" href="https://wa.me/5492615136193?text=Hola%20D'%20Burgers!%20Quiero%20pedir%20el%20Super%20Lomo%20%2B%20Papas." target="_blank" rel="noopener noreferrer">Pedir por WhatsApp</a>
+          </div>
+          <div class="feature-visual" aria-hidden="true">
+            <span>🥖🍟</span>
+            <!-- REEMPLAZAR IMAGEN: foto super lomo con papas -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="panchos">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Clásicos</p>
+          <h2 class="section-title">Panchos</h2>
+        </div>
+        <div class="simple-grid">
+          <article class="simple-card reveal">
+            <div class="simple-icon">🌭</div>
+            <h3>Pancho Clásico</h3>
+            <p>Con aderezos a elección.</p>
+            <a class="btn btn-outline btn-sm" href="https://wa.me/5492615136193?text=Hola%20D'%20Burgers!%20Quiero%20pedir%20un%20Pancho%20Cl%C3%A1sico." target="_blank" rel="noopener noreferrer">Pedir</a>
+          </article>
+          <article class="simple-card reveal">
+            <div class="simple-icon">🌭🔥</div>
+            <h3>Pancho Premium</h3>
+            <p>Cargado con toppings especiales.</p>
+            <a class="btn btn-outline btn-sm" href="https://wa.me/5492615136193?text=Hola%20D'%20Burgers!%20Quiero%20pedir%20un%20Pancho%20Premium." target="_blank" rel="noopener noreferrer">Pedir</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="acompanamientos">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Para acompañar</p>
+          <h2 class="section-title">Papas, Nuggets, <span>Picada y Aros</span></h2>
+        </div>
+        <div class="simple-grid four">
+          <article class="simple-card reveal">
+            <div class="simple-icon">🍟</div>
+            <h3>Papas</h3>
+            <p>Crocantes y doradas, el acompañamiento perfecto.</p>
+            <a class="btn btn-outline btn-sm" href="https://wa.me/5492615136193?text=Hola%20D'%20Burgers!%20Quiero%20pedir%20papas." target="_blank" rel="noopener noreferrer">Pedir</a>
+          </article>
+          <article class="simple-card reveal">
+            <div class="simple-icon">🍗</div>
+            <h3>Nuggets</h3>
+            <p>Dorados por fuera, tiernos por dentro.</p>
+            <a class="btn btn-outline btn-sm" href="https://wa.me/5492615136193?text=Hola%20D'%20Burgers!%20Quiero%20pedir%20nuggets." target="_blank" rel="noopener noreferrer">Pedir</a>
+          </article>
+          <article class="simple-card reveal">
+            <div class="simple-icon">🧀</div>
+            <h3>Picada</h3>
+            <p>Para compartir con todo.</p>
+            <a class="btn btn-outline btn-sm" href="https://wa.me/5492615136193?text=Hola%20D'%20Burgers!%20Quiero%20pedir%20una%20picada." target="_blank" rel="noopener noreferrer">Pedir</a>
+          </article>
+          <article class="simple-card reveal">
+            <div class="simple-icon">🧅</div>
+            <h3>Aros de cebolla</h3>
+            <p>Crujientes y adictivos.</p>
+            <a class="btn btn-outline btn-sm" href="https://wa.me/5492615136193?text=Hola%20D'%20Burgers!%20Quiero%20pedir%20aros%20de%20cebolla." target="_blank" rel="noopener noreferrer">Pedir</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="extras">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Sumale sabor</p>
+          <h2 class="section-title">Salsas y <span>extras</span></h2>
+        </div>
+        <div class="extras-wrap reveal">
+          <div class="extras-group">
+            <h3>Salsas</h3>
+            <div class="tag-list">
+              <span class="tag">Salsa D'</span>
+              <span class="tag">Onion Rings</span>
+              <span class="tag">Tasty</span>
+              <span class="tag">Big D'</span>
+              <span class="tag">Mayonesa casera</span>
+              <span class="tag">Mayochimi</span>
+              <span class="tag">Sriracha</span>
+              <span class="tag">Barbacoa</span>
+            </div>
+          </div>
+          <div class="extras-group">
+            <h3>Extras</h3>
+            <div class="tag-list">
+              <span class="tag">Cheddar</span>
+              <span class="tag">Bacon</span>
+              <span class="tag">Huevo</span>
+              <span class="tag">Provolone</span>
+              <span class="tag">Roquefort</span>
+              <span class="tag">Jalapeño</span>
+              <span class="tag">Guacamole</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="bebidas">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Para bajar la smash</p>
+          <h2 class="section-title">Bebidas</h2>
+        </div>
+        <div class="tabs reveal" role="tablist" aria-label="Categorías de bebidas">
+          <button class="tab active" role="tab" aria-selected="true" aria-controls="tab-gaseosas" id="tab-btn-gaseosas" data-tab="tab-gaseosas">Gaseosas y aguas</button>
+          <button class="tab" role="tab" aria-selected="false" aria-controls="tab-latas" id="tab-btn-latas" data-tab="tab-latas">Cervezas lata y botella chica</button>
+          <button class="tab" role="tab" aria-selected="false" aria-controls="tab-710" id="tab-btn-710" data-tab="tab-710">Cervezas 710</button>
+          <button class="tab" role="tab" aria-selected="false" aria-controls="tab-combos" id="tab-btn-combos" data-tab="tab-combos">Combos</button>
+        </div>
+
+        <div class="tab-panels">
+          <div class="tab-panel active" role="tabpanel" id="tab-gaseosas" aria-labelledby="tab-btn-gaseosas">
+            <div class="drink-grid">
+              <div class="drink-card"><span>🥤</span><h3>Gaseosa línea Coca</h3><p>Consultar variedades</p></div>
+              <div class="drink-card"><span>🥤</span><h3>Sprite / Fanta</h3><p>Consultar disponibilidad</p></div>
+              <div class="drink-card"><span>💧</span><h3>Agua mineral</h3><p>Con o sin gas</p></div>
+              <div class="drink-card"><span>🧃</span><h3>Agua saborizada</h3><p>Consultar sabores</p></div>
+            </div>
+          </div>
+          <div class="tab-panel" role="tabpanel" id="tab-latas" aria-labelledby="tab-btn-latas" hidden>
+            <div class="drink-grid">
+              <div class="drink-card"><span>🍺</span><h3>Cerveza lata</h3><p>Consultar marcas</p></div>
+              <div class="drink-card"><span>🍺</span><h3>Botella chica</h3><p>Consultar marcas</p></div>
+            </div>
+          </div>
+          <div class="tab-panel" role="tabpanel" id="tab-710" aria-labelledby="tab-btn-710" hidden>
+            <div class="drink-grid">
+              <div class="drink-card"><span>🍻</span><h3>Cerveza 710</h3><p>Ideal para compartir</p></div>
+            </div>
+          </div>
+          <div class="tab-panel" role="tabpanel" id="tab-combos" aria-labelledby="tab-btn-combos" hidden>
+            <div class="drink-grid">
+              <div class="drink-card"><span>🍔🥤</span><h3>Combo bebida</h3><p>Sumá bebida a tu burger</p></div>
+              <div class="drink-card"><span>🍻🍟</span><h3>Combo birra</h3><p>Consultá opciones por WhatsApp</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="contacto">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">Contacto</p>
+          <h2 class="section-title">Pedí tu <span>D' Burger</span></h2>
+          <p class="section-desc">Estamos en Fray Luis Beltrán y Villa Nueva, Mendoza. Hacé tu pedido directo por WhatsApp.</p>
+          <div class="contact-zones">
+            <div class="zone-card">
+              <span class="zone-icon">📍</span>
+              <div>
+                <h3>Fray Luis Beltrán</h3>
+                <p>Mendoza, Argentina</p>
+              </div>
+            </div>
+            <div class="zone-card">
+              <span class="zone-icon">📍</span>
+              <div>
+                <h3>Villa Nueva</h3>
+                <p>Mendoza, Argentina</p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-primary btn-lg" href="https://wa.me/5492615136193?text=Hola%20D'%20Burgers!%20Quiero%20hacer%20un%20pedido." target="_blank" rel="noopener noreferrer">WhatsApp: 261 513-6193</a>
+            <a class="btn btn-outline" href="https://instagram.com/d._burgers" target="_blank" rel="noopener noreferrer" aria-label="Instagram de D' Burgers">@d._burgers</a>
+          </div>
+        </div>
+        <div class="contact-panel reveal">
+          <div class="contact-panel-inner">
+            <div class="contact-big">🍔</div>
+            <h3>D' Burgers</h3>
+            <p>Hamburguesas estilo smash</p>
+            <ul class="contact-list">
+              <li><strong>WhatsApp:</strong> <a href="https://wa.me/5492615136193" target="_blank" rel="noopener noreferrer">261 513-6193</a></li>
+              <li><strong>Zonas:</strong> Fray Luis Beltrán · Villa Nueva</li>
+              <li><strong>Provincia:</strong> Mendoza, Argentina</li>
+            </ul>
+            <!-- REEMPLAZAR IMAGEN: mapa, foto local o collage de burgers -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© D' Burgers – Fray Luis Beltrán, Mendoza</p>
+      <p class="footer-note">Hamburguesas estilo smash · Pedidos por WhatsApp</p>
+    </div>
+  </footer>
+
+  <button class="cart-fab" id="cart-fab" aria-label="Abrir carrito" aria-haspopup="dialog" aria-controls="cart-drawer">
+    <span class="cart-fab-icon">🛒</span>
+    <span class="cart-count" id="cart-count">0</span>
+  </button>
+
+  <a class="wa-float" href="https://wa.me/5492615136193?text=Hola%20D'%20Burgers!%20Quiero%20hacer%20un%20pedido." target="_blank" rel="noopener noreferrer" aria-label="Pedir por WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path fill="currentColor" d="M19.11 17.53c-.27-.14-1.6-.79-1.84-.88-.25-.09-.43-.14-.61.14-.18.27-.7.88-.86 1.06-.16.18-.32.2-.59.07-.27-.14-1.14-.42-2.17-1.34-.8-.71-1.34-1.59-1.5-1.86-.16-.27-.02-.42.12-.55.12-.12.27-.32.41-.48.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.61-1.47-.84-2.01-.22-.53-.45-.46-.61-.47l-.52-.01c-.18 0-.48.07-.73.34-.25.27-.96.94-.96 2.3s.99 2.67 1.13 2.85c.14.18 1.95 2.98 4.73 4.18.66.29 1.18.46 1.58.59.66.21 1.27.18 1.75.11.53-.08 1.6-.66 1.83-1.29.23-.63.23-1.17.16-1.29-.07-.11-.25-.18-.52-.32zM16.03 5.33c-5.87 0-10.64 4.77-10.64 10.64 0 1.87.49 3.7 1.43 5.31l-1.52 5.55 5.68-1.49a10.6 10.6 0 0 0 5.05 1.28h.01c5.86 0 10.63-4.78 10.63-10.64 0-2.84-1.1-5.52-3.11-7.53a10.57 10.57 0 0 0-7.53-3.12zm0 19.35h-.01a8.83 8.83 0 0 1-4.5-1.23l-.32-.19-3.37.88.9-3.28-.21-.34a8.82 8.82 0 0 1-1.35-4.69c0-4.88 3.97-8.85 8.86-8.85 2.36 0 4.58.92 6.25 2.6a8.78 8.78 0 0 1 2.59 6.25c0 4.88-3.97 8.85-8.84 8.85z"/></svg>
+  </a>
+
+  <div class="cart-overlay" id="cart-overlay" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-label="Carrito de pedidos" aria-hidden="true">
+    <div class="cart-header">
+      <h2>Tu pedido</h2>
+      <button class="cart-close" id="cart-close" aria-label="Cerrar carrito">✕</button>
+    </div>
+    <div class="cart-body" id="cart-items">
+      <p class="cart-empty">Tu carrito está vacío. Sumá una burger para arrancar.</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <strong id="cart-total">$0</strong>
+      </div>
+      <button class="btn btn-primary btn-block" id="cart-send" disabled>Enviar pedido por WhatsApp</button>
+      <button class="btn btn-outline btn-block" id="cart-clear" disabled>Vaciar carrito</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
